@@ -1,13 +1,17 @@
-# Nown downloads
+# Stacknap for Mac
 
-Nown sets your Slack status from the Mac menu bar.
+Set your Slack status without leaving your editor.
 
-[Download Nown](https://getnown.vercel.app/download) or see [every version](https://github.com/rohit4242/nown-releases/releases).
+[Download for Apple silicon](https://stacknap.vercel.app/download) · [Try the demo](https://stacknap.vercel.app) · [Release history](https://github.com/rohit4242/nown-releases/releases)
 
-This repository holds only installers and updates. Nown isn't open source, so the automatic "Source code" files here contain just this page.
+![Stacknap’s teal cat asleep on a keyboard](https://stacknap.vercel.app/desk.webp)
 
-## Report a problem
+## Try it without Slack
 
-[Open an issue](https://github.com/rohit4242/nown-releases/issues) with your Nown and macOS versions, what you did and what happened. Issues are public, so leave out messages, keys and workspace details.
+Follow the [first launch guide](https://stacknap.vercel.app/download). This early build isn’t notarized by Apple. Choose **Skip setup**, press **Control + Option + N**, then type `walk 15m`. Pick a suggestion and paste it into Notes. Clipboard mode leaves Slack unchanged.
 
-Try the [support page](https://getnown.vercel.app/support) first.
+## Feedback
+
+Check [Help](https://stacknap.vercel.app/support) or [report a problem](https://github.com/rohit4242/nown-releases/issues). Include your macOS and Stacknap versions, what you tried and what happened. Reports are public. Leave out messages, credentials and workspace details.
+
+This repository contains installers and updates only. GitHub’s automatic source archives include this README. The app code is private.
